@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="monte_carlo_mpi/monte_carlo_mpi.vcxproj" Id="490b92e0-ca46-40fa-8fcd-0aa17cd01fed" />
+</Solution>
